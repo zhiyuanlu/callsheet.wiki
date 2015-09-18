@@ -32,4 +32,4 @@ Utilize the new phone system to build a new Call Sheet functionality and decommi
 Save the responses into a database table by using the Google Sheets API to extract the responses and insert them into a table on the ais schema.
 
 
-
+https://moneykey.atlassian.net/wiki/download/attachments/9469975/Call%20Sheet%20Process.png?version=1&modificationDate=1439927994290&api=v2&effects=drop-shadow
